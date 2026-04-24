@@ -1,0 +1,9 @@
+torch>=2.0.0
+torchaudio>=2.0.0
+numpy>=1.23
+scipy>=1.10
+PyYAML>=6.0
+matplotlib>=3.7
+phonemizer>=3.2.1          # optional — needed for use_phonemes=True
+librosa>=0.10.0            # optional — needed for pyin-based F0 extraction
+openai-whisper>=20231117   # optional — needed for CER evaluation

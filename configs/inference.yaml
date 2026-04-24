@@ -1,0 +1,24 @@
+# Inference / synthesis configuration
+
+inference:
+  # Sampling stochasticity (0 = deterministic)
+  noise_scale:    0.667    # posterior sampling noise for latent z
+  noise_scale_w:  0.8      # duration predictor sampling noise
+  length_scale:   1.0      # > 1 = slower speech, < 1 = faster
+
+  # Speaker (ignored for single-speaker models)
+  default_speaker_id: 0
+
+  # Reference encoder for zero-shot voice cloning
+  use_reference_encoder: false
+  reference_wav: null       # path to reference audio
+
+  # Output
+  output_sample_rate: 22050  # must match audio.sample_rate in vits.yaml
+
+  # Batch synthesis
+  batch_size:   1            # increase for GPU batch synthesis
+  max_text_len: 500          # characters; longer texts are chunked
+
+  # Device
+  device: null               # null = auto-detect (cuda if available, else cpu)
